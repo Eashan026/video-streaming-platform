@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StreamHub - Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">🎬 StreamHub</div>
+    <input type="text" id="searchBox" placeholder="Search videos..." class="search-box">
+    <a href="upload.html" class="upload-btn">+ Upload</a>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">All Videos</h2>
+    <div id="videoGrid" class="video-grid">
+      <!-- Video cards injected by app.js -->
+    </div>
+    <p id="emptyMsg" class="empty-msg" style="display:none;">
+      No videos yet. Click "Upload" to add the first one!
+    </p>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    // Home page specific logic
+    loadVideoGrid();
+
+    document.getElementById('searchBox').addEventListener('input', (e) => {
+      loadVideoGrid(e.target.value);
+    });
+  </script>
+</body>
+</html>

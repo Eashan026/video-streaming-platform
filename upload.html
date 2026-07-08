@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StreamHub - Upload</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">🎬 StreamHub</a>
+  </header>
+
+  <main class="container">
+    <div class="upload-card">
+      <h2 class="section-title">Upload a Video</h2>
+
+      <form id="uploadForm">
+        <label class="form-label">Title</label>
+        <input type="text" id="title" class="form-input" placeholder="Video title" required>
+
+        <label class="form-label">Description</label>
+        <textarea id="description" class="form-input" placeholder="What is this video about?" rows="4"></textarea>
+
+        <label class="form-label">Video file (.mp4)</label>
+        <input type="file" id="videoFile" accept="video/mp4" required>
+
+        <button type="submit" class="upload-submit-btn">Upload</button>
+        <p id="uploadStatus" class="upload-status"></p>
+      </form>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    document.getElementById('uploadForm').addEventListener('submit', handleUpload);
+  </script>
+</body>
+</html>

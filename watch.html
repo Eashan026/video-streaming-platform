@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StreamHub - Watch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">🎬 StreamHub</a>
+    <input type="text" id="searchBox" placeholder="Search videos..." class="search-box">
+    <a href="upload.html" class="upload-btn">+ Upload</a>
+  </header>
+
+  <main class="container watch-layout">
+    <div class="player-col">
+      <video id="player" controls autoplay class="video-player"></video>
+      <h1 id="videoTitle" class="video-title">Loading...</h1>
+      <p id="videoMeta" class="video-meta"></p>
+      <p id="videoDesc" class="video-desc"></p>
+    </div>
+
+    <aside class="recommend-col">
+      <h3 class="section-title">More videos</h3>
+      <div id="recommendList" class="recommend-list"></div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    loadWatchPage();
+
+    document.getElementById('searchBox').addEventListener('input', (e) => {
+      window.location.href = 'index.html';
+    });
+  </script>
+</body>
+</html>

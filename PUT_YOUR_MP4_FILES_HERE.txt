@@ -1,0 +1,11 @@
+Place your .mp4 files in this folder.
+
+The two sample entries seeded in VideoStreamServer.java expect files
+named "sample1.mp4" and "sample2.mp4" here. Either:
+
+  1. Rename any two short .mp4 files you have to sample1.mp4 / sample2.mp4
+     and drop them in this folder, OR
+  2. Just use the Upload page in the app -- it saves files here automatically
+     and registers them so they show up on the home page.
+
+Any video you upload through the web UI will also land in this folder.

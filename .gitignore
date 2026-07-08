@@ -1,0 +1,3 @@
+*.class
+backend/videos/*.mp4
+!backend/videos/PUT_YOUR_MP4_FILES_HERE.txt

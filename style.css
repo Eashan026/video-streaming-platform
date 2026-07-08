@@ -1,0 +1,229 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background: #0f0f0f;
+  color: #f1f1f1;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 14px 30px;
+  background: #181818;
+  border-bottom: 1px solid #2a2a2a;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.search-box {
+  flex: 1;
+  max-width: 500px;
+  padding: 10px 16px;
+  border-radius: 20px;
+  border: 1px solid #303030;
+  background: #121212;
+  color: #fff;
+  outline: none;
+}
+
+.upload-btn {
+  background: #ff4d4d;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.upload-btn:hover { background: #ff6666; }
+
+/* ---------- Layout ---------- */
+.container {
+  padding: 24px 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.section-title {
+  margin-bottom: 16px;
+  font-size: 18px;
+  color: #ddd;
+}
+
+/* ---------- Video Grid ---------- */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.video-card {
+  cursor: pointer;
+  background: #181818;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.15s ease;
+}
+
+.video-card:hover { transform: translateY(-4px); }
+
+.thumb {
+  width: 100%;
+  aspect-ratio: 16/9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.card-info { padding: 10px 12px; }
+
+.card-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-meta {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.empty-msg {
+  color: #888;
+  margin-top: 40px;
+  text-align: center;
+}
+
+/* ---------- Watch Page ---------- */
+.watch-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+.video-player {
+  width: 100%;
+  border-radius: 10px;
+  background: #000;
+  max-height: 70vh;
+}
+
+.video-title {
+  margin-top: 14px;
+  font-size: 20px;
+}
+
+.video-meta {
+  color: #aaa;
+  font-size: 13px;
+  margin: 6px 0 12px;
+}
+
+.video-desc {
+  background: #181818;
+  padding: 14px;
+  border-radius: 8px;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+.recommend-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.recommend-item {
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+  background: #181818;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.recommend-item .thumb {
+  width: 120px;
+  min-width: 120px;
+  aspect-ratio: 16/9;
+  border-radius: 6px;
+  font-size: 20px;
+}
+
+.recommend-item .card-title {
+  font-size: 13px;
+  white-space: normal;
+}
+
+/* ---------- Upload Page ---------- */
+.upload-card {
+  max-width: 500px;
+  margin: 20px auto;
+  background: #181818;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.form-label {
+  display: block;
+  margin: 14px 0 6px;
+  font-size: 13px;
+  color: #ccc;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #303030;
+  background: #0f0f0f;
+  color: #fff;
+  outline: none;
+}
+
+.upload-submit-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #ff4d4d;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.upload-submit-btn:hover { background: #ff6666; }
+
+.upload-status {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #4dff88;
+}
+
+@media (max-width: 800px) {
+  .watch-layout { grid-template-columns: 1fr; }
+}
