@@ -1,6 +1,7 @@
 # StreamHub — Video Streaming Platform
 
 A full working video streaming web app built for an internship project.
+INTERN ID CITS4628
 
 ## Tech stack (and why)
 
